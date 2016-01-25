@@ -2,7 +2,7 @@
 
 ## Folder Structures
 
-![General](blob:https://drive.google.com/4b6931f9-014f-4588-a7ed-cdf2695ca2ed)
+![General](https://drive.google.com/4b6931f9-014f-4588-a7ed-cdf2695ca2ed)
 
 The current folder structure is simple and focused. There are several files, but grouped by
 context of them.
